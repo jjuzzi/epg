@@ -234,6 +234,12 @@
     <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/novaleague2_normal_v2.png" />
     <url>http://www.magentatv.gr</url>
   </channel>
+<channel id="eurosport1.gr">
+    <display-name lang="el">Eurosport 1 HD</display-name>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/8a397d12/2021/09/28/48585e9c-0f5b-4fa6-86e4-519c75513b67_xl.png" />
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/8a397d12/2021/09/28/48585e9c-0f5b-4fa6-86e4-519c75513b67_xl.png" />
+    <url>http://www.nova.gr</url>
+  </channel>
 <channel id="nationalgeographic.gr">
     <display-name lang="el">National Geographic</display-name>
     <icon src="https://images-web.forthnet-be.cdn.united.cloud/8a397d12/2021/09/28/cfc5d666-6dfc-4ab0-a22b-66e7b868fe9f_xl.png" />
@@ -342,6 +348,12 @@
     <display-name lang="el">MyZen TV</display-name>
     <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/MyZen_TV-normal.png" />
     <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/MyZen_TV-normal.png" />
+    <url>http://www.cosmote.gr</url>
+  </channel>
+<channel id="disneychannel.gr">
+    <display-name lang="el">Disney Channel</display-name>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/disneychannel-normal.png" />
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/channel_logos/disneychannel-normal.png" />
     <url>http://www.cosmote.gr</url>
   </channel>
 <channel id="disneyjunior.gr">
@@ -33949,6 +33961,467 @@
       <value>G</value>
     </rating>
   </programme>
+<programme start="20261126003000 -0600" stop="20261126013000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">HS 142, Μπίσοφσχοφεν - Αυστρία. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
+<programme start="20261126013000 -0600" stop="20261126030000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σνούκερ: Οπεν Βόρειας Ιρλανδίας</title>
+    <desc lang="el">Τελικός, Μπέλφαστ. Το τουρνουά κατάταξης Northern Ireland Open αποτελεί μέρος του κουαρτέτου Home Nations, μαζί με τα English Open, Scottish Open και Welsh Open. Ο νικητής της τετράδας αυτής λαμβάνει ένα τεράστιο χρηματικό έπαθλο.</desc>
+    <category lang="el">Σνούκερ</category>
+    <category lang="el">Μπιλιάρδο</category>
+    <category lang="el">Αθλητική</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/04/61140571-0646-4d93-8f50-bda8177a7ed7_stb_xl.jpg" />
+    <country lang="el">Ηνωμένο Βασίλειο</country>
+  </programme>
+<programme start="20261126030000 -0600" stop="20261126040000 -0600" channel="eurosport1.gr">
+    <title lang="el">Ιστιοπλοία: Sail Gp</title>
+    <desc lang="el">Ντουμπάι. Ολη η αγωνιστική δράση από το Sail GP.</desc>
+    <category lang="el">Ιστοπλοΐα</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/06/20/7ab6669a-078b-46eb-9c0e-0d2ac7723150_stb_xl.jpg" />
+    <country lang="el">Ηνωμένα Αραβικά Εμιράτα</country>
+  </programme>
+<programme start="20261126040000 -0600" stop="20261126043000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Men's Downhill, Λίλεχαμερ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/03/03/21803909-4185-4520-b792-036772ec4984_stb_xl.jpg" />
+  </programme>
+<programme start="20261126043000 -0600" stop="20261126050000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Super-G Ανδρών, Λίλεχαμερ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/03/03/21803909-4185-4520-b792-036772ec4984_stb_xl.jpg" />
+  </programme>
+<programme start="20261126050000 -0600" stop="20261126060000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Ski Flying, HS 240 Ανδρών, Πλάνιτσα. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
+<programme start="20261126060000 -0600" stop="20261126070000 -0600" channel="eurosport1.gr">
+    <title lang="el">Τρέϊλ: GT World Series</title>
+    <desc lang="el">Ανασκόπηση Σεζόν. Το Golden Trail World Series είναι μια διεθνής σειρά αγώνων ορεινού τρεξίματος βασισμένη σε σύστημα βαθμολογίας, η οποία περιλαμβάνει κάθε χρόνο διαφορετικούς κορυφαίους αγώνες.</desc>
+    <category lang="el">Ορεινό Τρέξιμο</category>
+    <category lang="el">Τρέξιμο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/05/11/06815298_2a67_4190_a49b_afffc82c10e7_xl.jpg" />
+  </programme>
+<programme start="20261126070000 -0600" stop="20261126073000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Τσεχία</title>
+    <desc lang="el">Μαζική εκκίνηση γυναικών, Νόβε Μέστο. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/08/08/ffc109e8-68f6-4618-9ac3-70aeac307f6d_stb_xl.jpg" />
+  </programme>
+<programme start="20261126073000 -0600" stop="20261126081500 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Νορβηγία</title>
+    <desc lang="el">Μαζική εκκίνηση γυναικών, Οσλο. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/12/07/4d0273b5-e0e3-4069-8094-4a08c2dfb959_stb_xl.jpg" />
+  </programme>
+<programme start="20261126081500 -0600" stop="20261126090000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Νορβηγία</title>
+    <desc lang="el">Μαζική εκκίνηση ανδρών, Οσλο. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/12/07/4d0273b5-e0e3-4069-8094-4a08c2dfb959_stb_xl.jpg" />
+  </programme>
+<programme start="20261126090000 -0600" stop="20261126111000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό ανδρών, Κοντιολάχτι (Z). Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261126111000 -0600" stop="20261126120000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: Αυστρία</title>
+    <desc lang="el">2η Κούρσα Σλάλομ Ανδρών, Γκουργκλ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/cc5ac325-004c-4263-98d0-faafdcc55067_stb_xl.jpg" />
+  </programme>
+<programme start="20261126120000 -0600" stop="20261126130000 -0600" channel="eurosport1.gr">
+    <title lang="el">Ιππασία: FEI Παγκόσμιο Κύπελλο: ΗΠΑ</title>
+    <desc lang="el">Λος Αντζελες. Η διοργάνωση περιλαμβάνει μια σειρά προκριματικών τουρνουά που κορυφώνονται στους τελικούς κατηγοριών. Οι κυριότερες εξ αυτών είναι η ιππική δεξιοτεχνία, η υπερπήδηση εμποδίων, η αμαξοδήγηση και η γυμνιππευτική.</desc>
+    <category lang="el">Ιππικό Άθλημα</category>
+    <category lang="el">Υπερπήδηση Εμποδίων</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/06/1ac8ded4-2dcd-4afd-8ef8-42152985d601_stb_xl.jpg" />
+    <country lang="el">ΗΠΑ</country>
+  </programme>
+<programme start="20261126130000 -0600" stop="20261126150000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σνούκερ: Οπεν Βόρειας Ιρλανδίας</title>
+    <desc lang="el">Τελικός, Μπέλφαστ. Το τουρνουά κατάταξης Northern Ireland Open αποτελεί μέρος του κουαρτέτου Home Nations, μαζί με τα English Open, Scottish Open και Welsh Open. Ο νικητής της τετράδας αυτής λαμβάνει ένα τεράστιο χρηματικό έπαθλο.</desc>
+    <category lang="el">Σνούκερ</category>
+    <category lang="el">Μπιλιάρδο</category>
+    <category lang="el">Αθλητική</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/04/61140571-0646-4d93-8f50-bda8177a7ed7_stb_xl.jpg" />
+    <country lang="el">Ηνωμένο Βασίλειο</country>
+  </programme>
+<programme start="20261126150000 -0600" stop="20261126160000 -0600" channel="eurosport1.gr">
+    <title lang="el">Ιστιοπλοία: Sail Gp</title>
+    <desc lang="el">Ντουμπάι. Ολη η αγωνιστική δράση από το Sail GP.</desc>
+    <category lang="el">Ιστοπλοΐα</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/06/20/7ab6669a-078b-46eb-9c0e-0d2ac7723150_stb_xl.jpg" />
+    <country lang="el">Ηνωμένα Αραβικά Εμιράτα</country>
+  </programme>
+<programme start="20261126160000 -0600" stop="20261126170000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό ανδρών, Κοντιολάχτι. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261126170000 -0600" stop="20261126174500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Λιλεχάμερ, Ομαδικό (Μικτό), HS 140. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
+<programme start="20261126174500 -0600" stop="20261126183000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">HS 140, Λιλεχάμερ, Ανδρες. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
+<programme start="20261126183000 -0600" stop="20261126200000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό ανδρών, Κοντιολάχτι. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261126200000 -0600" stop="20261126220000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σνούκερ: Διεθνές Πρωτάθλημα</title>
+    <desc lang="el">Τελικός. Η διοργάνωση διεξήχθη πρώτη φορά το 2012. Πρόκειται για ένα event με τεράστιο πρεστίζ. Οι κορυφαίοι αθλητές σνούκερ δίνουν πάντα τον καλύτερο τους εαυτό προκειμένου να κερδίσουν το σπουδαίο αυτό τουρνουά.</desc>
+    <category lang="el">Σνούκερ</category>
+    <category lang="el">Μπιλιάρδο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2023/11/01/661a6358-8f5c-42cd-9fa0-e579e0229cb9_stb_xl.jpg" />
+    <country lang="el">Κίνα</country>
+  </programme>
+<programme start="20261126220000 -0600" stop="20261126230000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: Αυστρία</title>
+    <desc lang="el">1η Κούρσα Σλάλομ Γυναικών, Γκουργκλ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/cc5ac325-004c-4263-98d0-faafdcc55067_stb_xl.jpg" />
+  </programme>
+<programme start="20261126230000 -0600" stop="20261126233500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: Αυστρία</title>
+    <desc lang="el">2η Κούρσα Σλάλομ Γυναικών, Γκουργκλ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/cc5ac325-004c-4263-98d0-faafdcc55067_stb_xl.jpg" />
+  </programme>
+<programme start="20261126233500 -0600" stop="20261127004500 -0600" channel="eurosport1.gr">
+    <title lang="el">Καλλιτεχνικό Πατινάζ: Γκραν Πρι</title>
+    <desc lang="el">Αθλητική εκπομπή (Z). Στη διοργάνωση διαγωνίζονται οι κορυφαίοι αθλητές του καλλιτεχνικού πατινάζ παγκοσμίως, μεταξύ των οποίων Ολυμπιονίκες, Παγκόσμιοι και Ευρωπαίοι Πρωταθλητές, και κάτοχοι μεταλλίων.</desc>
+    <category lang="el">Καλλιτεχνικό Πατινάζ</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/12/04/c7df022f-6342-47b6-b099-e9e116ba2c67_stb_xl.jpg" />
+    <country lang="el">Ιαπωνία</country>
+  </programme>
+<programme start="20261127004500 -0600" stop="20261127011500 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό ανδρών, Κοντιολάχτι. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261127011500 -0600" stop="20261127025000 -0600" channel="eurosport1.gr">
+    <title lang="el">Καλλιτεχνικό Πατινάζ: Γκραν Πρι</title>
+    <desc lang="el">Γυναίκες, Σύντομο Πρόγραμμα (Z). Στη διοργάνωση διαγωνίζονται οι κορυφαίοι αθλητές του καλλιτεχνικού πατινάζ παγκοσμίως, μεταξύ των οποίων Ολυμπιονίκες, Παγκόσμιοι και Ευρωπαίοι Πρωταθλητές, και κάτοχοι μεταλλίων.</desc>
+    <category lang="el">Καλλιτεχνικό Πατινάζ</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/12/04/c7df022f-6342-47b6-b099-e9e116ba2c67_stb_xl.jpg" />
+    <country lang="el">Ιαπωνία</country>
+  </programme>
+<programme start="20261127025000 -0600" stop="20261127031500 -0600" channel="eurosport1.gr">
+    <title lang="el">Καλλιτεχνικό Πατινάζ: Γκραν Πρι</title>
+    <desc lang="el">Ζευγάρια (Μεικτό), Σύντομο Πρόγραμμα. Στη διοργάνωση διαγωνίζονται οι κορυφαίοι αθλητές του καλλιτεχνικού πατινάζ παγκοσμίως, μεταξύ των οποίων Ολυμπιονίκες, Παγκόσμιοι και Ευρωπαίοι Πρωταθλητές, και κάτοχοι μεταλλίων.</desc>
+    <category lang="el">Καλλιτεχνικό Πατινάζ</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/12/04/c7df022f-6342-47b6-b099-e9e116ba2c67_stb_xl.jpg" />
+    <country lang="el">Ιαπωνία</country>
+  </programme>
+<programme start="20261127031500 -0600" stop="20261127045000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Ρούκα 10km C (Γυναίκες) (Z). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261127045000 -0600" stop="20261127055000 -0600" channel="eurosport1.gr">
+    <title lang="el">Βορινό Σύνθετο: Φινλανδία</title>
+    <desc lang="el">Ανδρες, HS 142, Ρούκα (Z). Παρακολουθήστε τους αγώνες του Παγκοσμίου Κυπέλλου Βορινού Σύνθετου. Το αγώνισμα αποτελεί έναν συνδυασμό του σκι ανώμαλου δρόμου και του άλματος με σκι.</desc>
+    <category lang="el">Βόρειο Σύνθετο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/db3bd77b-1f7b-452d-b9ae-948dc67c79fe_stb_xl.jpg" />
+  </programme>
+<programme start="20261127055000 -0600" stop="20261127073000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Ρούκα 10km C (Ανδρες) (Z). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261127073000 -0600" stop="20261127082000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό ανδρών, Κοντιολάχτι. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261127082000 -0600" stop="20261127090000 -0600" channel="eurosport1.gr">
+    <title lang="el">Βορινό Σύνθετο: Φινλανδία</title>
+    <desc lang="el">Ρούκα Compact 7,5 χλμ. (Ανδρες) (Z). Παρακολουθήστε τους αγώνες του Παγκοσμίου Κυπέλλου Βορινού Σύνθετου. Το αγώνισμα αποτελεί έναν συνδυασμό του σκι ανώμαλου δρόμου και του άλματος με σκι.</desc>
+    <category lang="el">Βόρειο Σύνθετο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/db3bd77b-1f7b-452d-b9ae-948dc67c79fe_stb_xl.jpg" />
+  </programme>
+<programme start="20261127090000 -0600" stop="20261127111000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό γυναικών, Κοντιολάχτι (Z). Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261127111000 -0600" stop="20261127113000 -0600" channel="eurosport1.gr">
+    <title lang="el">Καλλιτεχνικό Πατινάζ: Γκραν Πρι</title>
+    <desc lang="el">Σύντομο Πρόγραμμα. Στη διοργάνωση διαγωνίζονται οι κορυφαίοι αθλητές του καλλιτεχνικού πατινάζ παγκοσμίως, μεταξύ των οποίων Ολυμπιονίκες, Παγκόσμιοι και Ευρωπαίοι Πρωταθλητές, και κάτοχοι μεταλλίων.</desc>
+    <category lang="el">Καλλιτεχνικό Πατινάζ</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/12/04/c7df022f-6342-47b6-b099-e9e116ba2c67_stb_xl.jpg" />
+    <country lang="el">Ιαπωνία</country>
+  </programme>
+<programme start="20261127113000 -0600" stop="20261127132000 -0600" channel="eurosport1.gr">
+    <title lang="el">Ελεύθερο Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Big Air, Ινσμπρουκ (Z). To ελεύθερο σκι είναι ένας τύπος χιονοδρομίας με ακροβατικά στον αέρα και τεχνικές. Οι αγώνες του είναι το Skicross, το Half Pipe και το Slope Style.</desc>
+    <category lang="el">Freestyle Σκι</category>
+    <category lang="el">Αθλητική</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/54744969-6c4f-4ed9-87ed-9671c2670ba2_stb_xl.jpg" />
+  </programme>
+<programme start="20261127132000 -0600" stop="20261127135000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αθλητικό Μαγκαζίνο</title>
+    <desc lang="el">Sail GP - Αγώνας στο Οριο. Εκπομπή για τον αθλητισμό.</desc>
+    <category lang="el">Ιστοπλοΐα</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/10/12/305cf46b-2d16-424f-9be3-9e346bcb7126_stb_xl.jpg" />
+  </programme>
+<programme start="20261127135000 -0600" stop="20261127150000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Ρούκα 10km C (Γυναίκες). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261127150000 -0600" stop="20261127163000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό γυναικών, Κοντιολάχτι. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261127163000 -0600" stop="20261127170000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αθλητικό Μαγκαζίνο</title>
+    <desc lang="el">Sail GP - Αγώνας στο Οριο. Εκπομπή για τον αθλητισμό.</desc>
+    <category lang="el">Ιστοπλοΐα</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/10/12/305cf46b-2d16-424f-9be3-9e346bcb7126_stb_xl.jpg" />
+  </programme>
+<programme start="20261127170000 -0600" stop="20261127174500 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Ρούκα 10km C (Γυναίκες). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261127174500 -0600" stop="20261127183000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Ρούκα 10km C (Ανδρες). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261127183000 -0600" stop="20261127191500 -0600" channel="eurosport1.gr">
+    <title lang="el">Ελεύθερο Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Big Air, Ινσμπρουκ. To ελεύθερο σκι είναι ένας τύπος χιονοδρομίας με ακροβατικά στον αέρα και τεχνικές. Οι αγώνες του είναι το Skicross, το Half Pipe και το Slope Style.</desc>
+    <category lang="el">Freestyle Σκι</category>
+    <category lang="el">Αθλητική</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/54744969-6c4f-4ed9-87ed-9671c2670ba2_stb_xl.jpg" />
+  </programme>
+<programme start="20261127191500 -0600" stop="20261127200000 -0600" channel="eurosport1.gr">
+    <title lang="el">Βορινό Σύνθετο: Φινλανδία</title>
+    <desc lang="el">Ρούκα Compact 7,5 χλμ. (Ανδρες). Παρακολουθήστε τους αγώνες του Παγκοσμίου Κυπέλλου Βορινού Σύνθετου. Το αγώνισμα αποτελεί έναν συνδυασμό του σκι ανώμαλου δρόμου και του άλματος με σκι.</desc>
+    <category lang="el">Βόρειο Σύνθετο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/db3bd77b-1f7b-452d-b9ae-948dc67c79fe_stb_xl.jpg" />
+  </programme>
+<programme start="20261127200000 -0600" stop="20261127220000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σνούκερ: Βρετανικό Οπεν</title>
+    <desc lang="el">Τελικός. Το Βρετανικό Οπεν είναι ένα επαγγελματικό τουρνουά σνούκερ, που διεξάγεται ως τουρνουά κατάταξης από το 1985.</desc>
+    <category lang="el">Σνούκερ</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/08/12/d80a8a23-da00-440f-9a11-57320417d3f3_stb_xl.jpg" />
+    <country lang="el">Ηνωμένο Βασίλειο</country>
+  </programme>
+<programme start="20261127220000 -0600" stop="20261127230000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: Αυστρία</title>
+    <desc lang="el">1η Κούρσα Σλάλομ Ανδρών, Γκουργκλ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/cc5ac325-004c-4263-98d0-faafdcc55067_stb_xl.jpg" />
+  </programme>
+<programme start="20261127230000 -0600" stop="20261128000000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: Αυστρία</title>
+    <desc lang="el">2η Κούρσα Σλάλομ Ανδρών, Γκουργκλ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/cc5ac325-004c-4263-98d0-faafdcc55067_stb_xl.jpg" />
+  </programme>
+<programme start="20261128000000 -0600" stop="20261128011000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Ατομικό γυναικών, Κοντιολάχτι. Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261128011000 -0600" stop="20261128014000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αθλητικό Μαγκαζίνο</title>
+    <desc lang="el">Sail GP - Αγώνας στο Οριο. Εκπομπή για τον αθλητισμό.</desc>
+    <category lang="el">Ιστοπλοΐα</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/10/12/305cf46b-2d16-424f-9be3-9e346bcb7126_stb_xl.jpg" />
+  </programme>
+<programme start="20261128014000 -0600" stop="20261128024500 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Χειμερινά σπορ (Z). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261128024500 -0600" stop="20261128030500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: Αυστρία</title>
+    <desc lang="el">2η Κούρσα Σλάλομ Γυναικών, Γκουργκλ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/14/cc5ac325-004c-4263-98d0-faafdcc55067_stb_xl.jpg" />
+  </programme>
+<programme start="20261128030500 -0600" stop="20261128040500 -0600" channel="eurosport1.gr">
+    <title lang="el">Βορινό Σύνθετο: Φινλανδία</title>
+    <desc lang="el">Ανδρες, HS 142, Ρούκα (Z). Παρακολουθήστε τους αγώνες του Παγκοσμίου Κυπέλλου Βορινού Σύνθετου. Το αγώνισμα αποτελεί έναν συνδυασμό του σκι ανώμαλου δρόμου και του άλματος με σκι.</desc>
+    <category lang="el">Βόρειο Σύνθετο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/db3bd77b-1f7b-452d-b9ae-948dc67c79fe_stb_xl.jpg" />
+  </programme>
+<programme start="20261128040500 -0600" stop="20261128060000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Χειμερινά σπορ (Z). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261128060000 -0600" stop="20261128072000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Χειμερινά σπορ (Z). Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261128072000 -0600" stop="20261128080000 -0600" channel="eurosport1.gr">
+    <title lang="el">Βορινό Σύνθετο: Φινλανδία</title>
+    <desc lang="el">Gundersen 10km, Ρούκα (Ανδρες) (Z). Παρακολουθήστε τους αγώνες του Παγκοσμίου Κυπέλλου Βορινού Σύνθετου. Το αγώνισμα αποτελεί έναν συνδυασμό του σκι ανώμαλου δρόμου και του άλματος με σκι.</desc>
+    <category lang="el">Βόρειο Σύνθετο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/db3bd77b-1f7b-452d-b9ae-948dc67c79fe_stb_xl.jpg" />
+  </programme>
+<programme start="20261128080000 -0600" stop="20261128092500 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Μικτή σκυταλοδρομία, Κοντιολάχτι (Z). Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261128092500 -0600" stop="20261128111500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">HS 142 ανδρών, Ρούκα (Z). Προκριματικά. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
+<programme start="20261128111500 -0600" stop="20261128123000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: ΗΠΑ</title>
+    <desc lang="el">Χειμερινά σπορ (Z). Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/49444ee0-c60e-4d30-b818-a7891fcbf5c0_xl.jpg" />
+  </programme>
+<programme start="20261128123000 -0600" stop="20261128144500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: ΗΠΑ</title>
+    <desc lang="el">Ανδρες SG, Βουνό Κάπερ (Z). Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/49444ee0-c60e-4d30-b818-a7891fcbf5c0_xl.jpg" />
+  </programme>
+<programme start="20261128144500 -0600" stop="20261128160000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Χειμερινά σπορ. Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261128160000 -0600" stop="20261128173000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">HS 142 ανδρών, Ρούκα. Προκριματικά. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
+<programme start="20261128173000 -0600" stop="20261128183000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Χειμερινά σπορ. Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261128183000 -0600" stop="20261128191500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: ΗΠΑ</title>
+    <desc lang="el">Χειμερινά σπορ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/49444ee0-c60e-4d30-b818-a7891fcbf5c0_xl.jpg" />
+  </programme>
+<programme start="20261128191500 -0600" stop="20261128200000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: ΗΠΑ</title>
+    <desc lang="el">Ανδρες SG, Βουνό Κάπερ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/49444ee0-c60e-4d30-b818-a7891fcbf5c0_xl.jpg" />
+  </programme>
+<programme start="20261128200000 -0600" stop="20261128220000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σνούκερ: Βρετανικό Πρωτάθλημα</title>
+    <desc lang="el">1ος γύρος. Το τουρνουά διεξήχθη πρώτη φορά το 1977 και είναι ένα εκ των 3 πιο σημαντικών event σνούκερ παγκοσμίως, τα οποία συναποτελούν το Triple Crown του αθλήματος.</desc>
+    <category lang="el">Σνούκερ</category>
+    <category lang="el">Μπιλιάρδο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/0bf61d83-dd99-4132-b571-e0e706ee254d_stb_xl.jpg" />
+    <country lang="el">Ηνωμένο Βασίλειο</country>
+  </programme>
+<programme start="20261128220000 -0600" stop="20261128235000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">HS 142 ανδρών, Ρούκα. Προκριματικά. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
+<programme start="20261128235000 -0600" stop="20261129004500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: ΗΠΑ</title>
+    <desc lang="el">Χειμερινά σπορ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/49444ee0-c60e-4d30-b818-a7891fcbf5c0_xl.jpg" />
+  </programme>
+<programme start="20261129004500 -0600" stop="20261129015000 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλπικό Σκι: Παγκόσμιο Κύπελλο: ΗΠΑ</title>
+    <desc lang="el">Ανδρες SG, Βουνό Κάπερ. Η κορυφαία διοργάνωση καταβάσεων περιλαμβάνει κούρσες σε 5 διαφορετικά αγωνίσματα: σλάλομ, γιγαντιαίο σλάλομ, super G, κατάβαση και σύνθετο.</desc>
+    <category lang="el">Αλπικό Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/49444ee0-c60e-4d30-b818-a7891fcbf5c0_xl.jpg" />
+  </programme>
+<programme start="20261129015000 -0600" stop="20261129023000 -0600" channel="eurosport1.gr">
+    <title lang="el">Βορινό Σύνθετο: Φινλανδία</title>
+    <desc lang="el">Χειμερινά σπορ (Z). Παρακολουθήστε τους αγώνες του Παγκοσμίου Κυπέλλου Βορινού Σύνθετου. Το αγώνισμα αποτελεί έναν συνδυασμό του σκι ανώμαλου δρόμου και του άλματος με σκι.</desc>
+    <category lang="el">Βόρειο Σύνθετο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/db3bd77b-1f7b-452d-b9ae-948dc67c79fe_stb_xl.jpg" />
+  </programme>
+<programme start="20261129023000 -0600" stop="20261129024500 -0600" channel="eurosport1.gr">
+    <title lang="el">Η Δύναμη των Σπορ</title>
+    <desc lang="el">Αθλητική Εκπομπή. Αθλητικό μαγκαζίνο.</desc>
+    <category lang="el">Σπορ</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/01/23/e4b87e12_8de2_4966_94ac_d17c6eaefd45_xl.jpg" />
+    <country lang="el">Ηνωμένο Βασίλειο</country>
+  </programme>
+<programme start="20261129024500 -0600" stop="20261129035500 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Χειμερινά σπορ (Z). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261129035500 -0600" stop="20261129045500 -0600" channel="eurosport1.gr">
+    <title lang="el">Βορινό Σύνθετο: Φινλανδία</title>
+    <desc lang="el">Ανδρες, HS 142, Ρούκα (Z). Παρακολουθήστε τους αγώνες του Παγκοσμίου Κυπέλλου Βορινού Σύνθετου. Το αγώνισμα αποτελεί έναν συνδυασμό του σκι ανώμαλου δρόμου και του άλματος με σκι.</desc>
+    <category lang="el">Βόρειο Σύνθετο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/24/db3bd77b-1f7b-452d-b9ae-948dc67c79fe_stb_xl.jpg" />
+  </programme>
+<programme start="20261129045500 -0600" stop="20261129060000 -0600" channel="eurosport1.gr">
+    <title lang="el">Σκι Ανώμαλου Δρόμου: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">Χειμερινά σπορ (Z). Πρόκειται για την πρώτη μορφή χιονοδρομίας. Στις μέρες μας, η ελεύθερη τεχνική μαζί με την κλασσική αποτελούν τις δυο επίσημες τεχνικές του αθλήματος.</desc>
+    <category lang="el">Σκι Αντοχής</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/23/b9c641d0-72a8-4bd5-a225-255e98bcc542_stb_xl.jpg" />
+  </programme>
+<programme start="20261129060000 -0600" stop="20261129072000 -0600" channel="eurosport1.gr">
+    <title lang="el">Δίαθλο: Παγκόσμιο Κύπελλο: Φινλανδία</title>
+    <desc lang="el">Σπριντ ανδρών, Κοντιολάχτι (Z). Με την "ελίτ" του αθλήματος να συμμετέχει και τις μεγάλες επιδόσεις πάντα στην ημερήσια διάταξη, η διοργάνωση είναι must για τους φίλους των χειμερινών σπορ.</desc>
+    <category lang="el">Δίαθλο</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/11/19/657f35b0-ca23-40e7-b250-a59ec615bcc7_stb_xl.jpg" />
+  </programme>
+<programme start="20261129072000 -0600" stop="20261129090500 -0600" channel="eurosport1.gr">
+    <title lang="el">Αλμα με Σκι: Παγκόσμιο Κύπελλο</title>
+    <desc lang="el">HS 142 ανδρών, Ρούκα (Z). Προκριματικά. Το άλμα με σκι αποτελεί ένα εντυπωσιακό χειμερινό άθλημα, όπου το μήκος και το στυλ του άλματος αποτελούν τα "κλειδιά" στην βαθμολογία των κριτών.</desc>
+    <category lang="el">Άλμπα με Σκι</category>
+    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/07/23/d07b48c3-1da1-4cb2-a349-70d65b1b52be_stb_xl.jpg" />
+  </programme>
 <programme start="20261126002500 -0600" stop="20261126011000 -0600" channel="nationalgeographic.gr">
     <title lang="el">Τραγωδία στον Αέρα - Ειδική Ερευνα</title>
     <title lang="xx">Air Crash - Special Report</title>
@@ -56168,6 +56641,3325 @@
     <category lang="el">Υγεία</category>
     <category lang="el">Wellbeing</category>
     <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/831/12/040035485212000800_1795341622549.jpg" />
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261126224000 +0000" stop="20261126230500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα αγόρια βρίσκουν έναν παγωμένο άνθρωπο των σπηλαίων και τον ξεπαγώνουν. Βοηθάνε τον Μπάφορντ τον νταή να βρει το χρυσόψαρό του με ένα υποβρύχιο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040005427012000800_1794989254170.jpg" />
+    <episode-num system="onscreen">S1 E19</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261126230500 +0000" stop="20261126232500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ρέμι και Κρίκετ μετακομίζουν σε δικό διαμέρισμα, αλλά ανακαλύπτουν ότι η συνεχόμενη διασκέδαση καταλήγει σε χάος. Η Τίλι εργάζεται ως εθελόντρια στο καταφύγιο ζώων, αλλά δεν θέλει να αποχωριστεί κανένα από αυτά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/263/872/040025906512000800_1794989561098.jpg" />
+    <episode-num system="onscreen">S1 E30</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261126232500 +0000" stop="20261126235000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ παίρνει έναν ρόλο σε διαφημιστικό αλλά χάνει την αυτοπεποίθησή του. Ο Μπιλ αντικαθιστά το φορτηγό του με ένα καινοτόμο ηλεκτρικό αυτοκίνητο, αλλά κερδίζει ακόμα περισσότερα απ' ό,τι περίμενε.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/267/776/040026382912000800_1794989680297.jpg" />
+    <episode-num system="onscreen">S2 E31</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261126235000 +0000" stop="20261127001000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η γιαγιά πείθει τους γείτονες ότι είναι μάγισσα και ο Μπιλ διοργανώνει ένα μπάρμπεκιου. O Κρίκετ έρχεται αντιμέτωπος με ένα δίλημμα, όταν το σχέδιό του να εκμεταλλευτεί οικονομικά ένα πηγάδι ευχών αιφνιδιάζει την Τίλυ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/267/776/040026382912000800_1794989680297.jpg" />
+    <episode-num system="onscreen">S2 E32</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127001000 +0000" stop="20261127003500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Γκρέτελ παλεύει με μια μασκότ. Ο Κέβιν κάνει φάρσα στον φίλο του.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/266/800/040038290212000800_1794989677199.jpg" />
+    <episode-num system="onscreen">S2 E37</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127003500 +0000" stop="20261127005500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Ο Κέβιν συρρικνώνεται. Η Γκρέτελ παλεύει με έναν άνθρωπο-αμάξι.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/266/800/040038290212000800_1794989677199.jpg" />
+    <episode-num system="onscreen">S2 E38</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127005500 +0000" stop="20261127012000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας είναι άρρωστη.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040005427012000800_1794989254170.jpg" />
+    <episode-num system="onscreen">S1 E20</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127012000 +0000" stop="20261127014000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Οι Φινέας και Φερμπ θέλουν να φτιάξουν μία μπάλα μπόουλινγκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040005427012000800_1794989254170.jpg" />
+    <episode-num system="onscreen">S1 E21</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127014000 +0000" stop="20261127020500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Οι παππούδες μιλάνε στα αγόρια για τους προγόνους τους.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040005427012000800_1794989254170.jpg" />
+    <episode-num system="onscreen">S1 E22</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127020500 +0000" stop="20261127022500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Γκρέτελ πολεμά ρομπότ. Κακοί επιτίθενται στο σχολείο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/266/800/040038290212000800_1794989677199.jpg" />
+    <episode-num system="onscreen">S2 E43</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127022500 +0000" stop="20261127024500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Ο Κέβιν γίνεται γιατρός. Η Γκρέτελ πουλάει παντελόνια.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/266/800/040038290212000800_1794989677199.jpg" />
+    <episode-num system="onscreen">S2 E44</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127024500 +0000" stop="20261127030500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Ο Νορντλ καλλιεργεί. Η Γκρέτελ παίρνει νέα ακουστικά.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/266/800/040038290212000800_1794989677199.jpg" />
+    <episode-num system="onscreen">S2 E45</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127030500 +0000" stop="20261127033000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Μπιλ υπόσχεται στην οικογένεια να πάνε στο εμπορικό κέντρο για φαγητό. Όμως τους ξεγελά και καταλήγουν σε ένα στούντιο φωτογράφισης. Ο Ρέμι κάνει κοπάνα από το μάθημα βιολιού για να αράξει με τον Κρίκετ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/263/872/040025906512000800_1794989561098.jpg" />
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127033000 +0000" stop="20261127035000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Όταν οι Γκριν τρώνε σε μία ψαροταβέρνα, ο Κρίκετ και η Τίλι αποφασίζουν να σώσουν ένα χταπόδι. Ο Κρίκετ χάνει όλα τα κρίτερμπόλ του και η Γκλόρια αρνείται να του τα επιστρέψει!</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/263/872/040025906512000800_1794989561098.jpg" />
+    <episode-num system="onscreen">S1 E9</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127035000 +0000" stop="20261127040000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ Γκριν και η οικογένειά του μετακομίζουν από την επαρχία στη Μεγαλούπολη. Κι ενώ προσπαθούν να εγκλιματιστούν, οι απόψεις τους για τις διαφορές ανάμεσα στην πόλη και στην ύπαιθρο αποκαλύπτονται με άκρως διασκεδαστικό τρόπο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040034394512000800_1794989287854.jpg" />
+    <episode-num system="onscreen">E61</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127040000 +0000" stop="20261127042000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Ο Trevor γίνεται η νέας μανίας στο σχολείο του Table Town, αλλά με τι κόστος; Η Kiff, ο Barry και η Terri πηγαίνουν στο εμπορικό κέντρο του Table Town, αλλά παγιδεύονται σε μια ατέλειωτη ουρά.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/228/712/040038650412000800_1794988949590.jpg" />
+    <episode-num system="onscreen">S2 E47</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127042000 +0000" stop="20261127044500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Επινοείται ένα νέο άθλημα. Ένας αποχυμωτής σπάει.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/228/712/040038650412000800_1794988949590.jpg" />
+    <episode-num system="onscreen">S2 E48</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127044500 +0000" stop="20261127051000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Τίλι σώζει τους σκόρους. Ο Κρίκετ μετατρέπεται σε Μπιλ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040034394512000800_1794989287854.jpg" />
+    <episode-num system="onscreen">S4 E102</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127051000 +0000" stop="20261127053000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ τρώει σκυλοτροφή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040034394512000800_1794989287854.jpg" />
+    <episode-num system="onscreen">E25</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127053000 +0000" stop="20261127055500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Σάξον βρίσκει την αγάπη. Το Δίλημμα του Ρέμι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040034394512000800_1794989287854.jpg" />
+    <episode-num system="onscreen">S4 E104</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127055500 +0000" stop="20261127062000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ φτιάχνουν ένα τρενάκι λούνα παρκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040005427012000800_1794989254170.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127062000 +0000" stop="20261127064500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα αγόρια μετατρέπουν το αυτοκίνητο σε τηλεκατευθυνόμενο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040005427012000800_1794989254170.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127064500 +0000" stop="20261127071000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ακουματισμό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S7 E158</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127071000 +0000" stop="20261127073500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Χρυσαλίς συνεχίζει την προσπάθειά της, να αποκαλύψει την ταυτότητα της Λέιντιμπαγκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S7 E159</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127073500 +0000" stop="20261127075500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127075500 +0000" stop="20261127082000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Γιαγιά σνομπάρει την Τίλι στο δημόσιο πάρκο, έτσι η Τίλι προσπαθεί να την κάνει να ζηλέψει. Η Γιαγιά φτιάχνει ιδιαίτερα μπισκότα όταν χτυπάνε τα παιδιά, δεν φτιάχνει περισσότερα όμως όταν γίνονται καλά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/263/872/040025906512000800_1794989561098.jpg" />
+    <episode-num system="onscreen">S1 E28</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127082000 +0000" stop="20261127084500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ δημιουργεί πανικό, όταν ελευθερώνει νυφίτσες στο καφέ. Τα πράγματα όμως βγαίνουν εκτός ελέγχου. Η Νάνσι καταστρέφει κατά λάθος τον Σάξον, όμως η Τίλι ξεσπάει στη Γιαγιά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/263/872/040025906512000800_1794989561098.jpg" />
+    <episode-num system="onscreen">S1 E29</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127084500 +0000" stop="20261127090500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Μπαλζίτ βρίσκεται σε μια γιγάντια φούσκα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/242/376/040005427112000800_1794989270584.jpg" />
+    <episode-num system="onscreen">S2 E42</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127090500 +0000" stop="20261127093000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας νομίζει ότι ο Τζέρεμι τη χωρίζει.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/242/376/040005427112000800_1794989270584.jpg" />
+    <episode-num system="onscreen">S2 E43</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127093000 +0000" stop="20261127095500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Μια περίεργη κάψουλα πέφτει στην αυλή και απελευθερώνει κάτι που τα αγόρια δεν μπορούν να ελέγξουν. Ο Ντουφ διοργανώνει ένα σεμινάριο ενθάρρυνσης. Τα αγόρια φτιάχνουν ένα ηλιακό σύστημα.</desc>
+    <credits>
+      <director>Ρόμπερτ Χιουζ</director>
+      <actor>Άλισον Στόουνερ</actor>
+      <actor>Άσλεϊ Τίσντεϊλ</actor>
+      <actor>Κέλι Χου</actor>
+      <actor>Μίτσελ Μούσο</actor>
+    </credits>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/352/040006666212000800_1794989224455.jpg" />
+    <episode-num system="onscreen">S4 E125</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127095500 +0000" stop="20261127102000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Εκδρομή στο ενυδρείο! Η Κιφ ανησυχεί ότι είναι ενοχλητική.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/228/712/040038650412000800_1794988949590.jpg" />
+    <episode-num system="onscreen">S2 E45</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127102000 +0000" stop="20261127104500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Το σπίτι του Τρόλι. Οι Τσάτερλι αγοράζουν μπουφάν.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/228/712/040038650412000800_1794988949590.jpg" />
+    <episode-num system="onscreen">S2 E46</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127104500 +0000" stop="20261127110500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Οι Γκριν πηγαίνουν σε κωμική παράσταση. Ο Κρίκετ δικάζεται.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040034394512000800_1794989287854.jpg" />
+    <episode-num system="onscreen">S4 E82</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127110500 +0000" stop="20261127113000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Νάνσι επιβλέπει τον αποξενωμένο πατέρα της.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040034394512000800_1794989287854.jpg" />
+    <episode-num system="onscreen">S4 E83</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127113000 +0000" stop="20261127115500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Χειμερινή παράδοση των Γκριν. Η Γκλόρια νιώθει επισκιασμένη.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040034394512000800_1794989287854.jpg" />
+    <episode-num system="onscreen">S4 E94</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127115500 +0000" stop="20261127122000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φερμπ γίνεται φίλος με έναν χαμαιλέοντα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/242/376/040005427112000800_1794989270584.jpg" />
+    <episode-num system="onscreen">S2 E55</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127122000 +0000" stop="20261127124500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας κάνει μαθήματα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/242/376/040005427112000800_1794989270584.jpg" />
+    <episode-num system="onscreen">S2 E56</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127124500 +0000" stop="20261127131000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Λέιντιμπαγκ αντιμετωπίζει τον Άργος.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S5 E122</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127131000 +0000" stop="20261127133000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Χρυσαλίς συνεχίζει την προσπάθειά της, να αποκαλύψει την ταυτότητα της Λέιντιμπαγκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S7 E159</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127133000 +0000" stop="20261127135500 +0000" channel="disneychannel.gr">
+    <title lang="el">Βαμπιρίνα: Βαμπίρ στην Εφηβεία</title>
+    <desc lang="el">Η Βι και η Σόφι τρώνε με τον Ελάιτζα και την αδερφή του.</desc>
+    <date>2025</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/238/972/040048035712000800_1794989109403.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127135500 +0000" stop="20261127142000 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Η Μπίλι συναντάει μια προφήτισσα από τον κόσμο των μάγων.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/247/756/040041603212000800_1794989309874.jpg" />
+    <episode-num system="onscreen">S2 E24</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127142000 +0000" stop="20261127144500 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Φαντάσματα ιππότες κυνηγούν την Κιμ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/244/328/040055009212000800_1794989231796.jpg" />
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127144500 +0000" stop="20261127151000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ακουματισμό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S7 E158</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127151000 +0000" stop="20261127153500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Οι πράκτορες εξουδετερώνονται με ρομποτικούς ψύλλους.</desc>
+    <credits>
+      <director>Ρόμπερτ Χιουζ</director>
+      <actor>Άλισον Στόουνερ</actor>
+      <actor>Άσλεϊ Τίσντεϊλ</actor>
+      <actor>Κέλι Χου</actor>
+      <actor>Μίτσελ Μούσο</actor>
+    </credits>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/352/040006666212000800_1794989224455.jpg" />
+    <episode-num system="onscreen">S4 E135</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127153500 +0000" stop="20261127155500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Όταν τα αγόρια στροβιλίζουν το σπίτι, η Κάντας ζαλίζεται.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/242/376/040005427112000800_1794989270584.jpg" />
+    <episode-num system="onscreen">S2 E52</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127155500 +0000" stop="20261127162000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Ο Trevor γίνεται η νέας μανίας στο σχολείο του Table Town, αλλά με τι κόστος; Η Kiff, ο Barry και η Terri πηγαίνουν στο εμπορικό κέντρο του Table Town, αλλά παγιδεύονται σε μια ατέλειωτη ουρά.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/228/712/040038650412000800_1794988949590.jpg" />
+    <episode-num system="onscreen">S2 E47</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127162000 +0000" stop="20261127164500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Επινοείται ένα νέο άθλημα. Ένας αποχυμωτής σπάει.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/228/712/040038650412000800_1794988949590.jpg" />
+    <episode-num system="onscreen">S2 E48</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127164500 +0000" stop="20261127171000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Τα πράγματα ξεφεύγουν.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/244/328/040055009212000800_1794989231796.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127171000 +0000" stop="20261127173000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ προσπαθεί να αποφύγει τον οδοντίατρο, ενώ ο Μπιλ τα βρίσκει δύσκολα με ένα πάζλ στην αίθουσα αναμονής. Η Τίλι και η Ανδρομέδα διανυκτερεύουν μαζί και προσπαθούν να μείνουν ξύπνιες όλο το βράδυ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/263/872/040025906512000800_1794989561098.jpg" />
+    <episode-num system="onscreen">S1 E25</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127173000 +0000" stop="20261127175500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Το τροχόσπιτο της Νάνσυ κλάπηκε. Ο Κρίκετ επιστάτης.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/263/872/040025906512000800_1794989561098.jpg" />
+    <episode-num system="onscreen">S1 E26</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127175500 +0000" stop="20261127182000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Tα αγόρια αποφασίζουν να εφεύρουν τον τροχό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/239/948/040005427412000800_1794989148228.jpg" />
+    <episode-num system="onscreen">S3 E73</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127182000 +0000" stop="20261127184500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η μαμά λέει στην Κάντας ότι θέλει να περάσουν τη μέρα μαζί.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/239/948/040005427412000800_1794989148228.jpg" />
+    <episode-num system="onscreen">S3 E74</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127184500 +0000" stop="20261127191000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Λέιντιμπαγκ και οι υπερήρωές της αντιμετωπίζουν την Πένταλτιμ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S4 E102</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127191000 +0000" stop="20261127193000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Χρυσαλίς συνεχίζει την προσπάθειά της, να αποκαλύψει την ταυτότητα της Λέιντιμπαγκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S7 E159</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127193000 +0000" stop="20261127195500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/223/332/040035157712000800_1794988899322.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127195500 +0000" stop="20261127202000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Η παρέα εξερευνά ένα νησί στα ανοιχτά του Ουιμπέρ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/244/328/040055009212000800_1794989231796.jpg" />
+    <episode-num system="onscreen">S1 E7</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127202000 +0000" stop="20261127204500 +0000" channel="disneychannel.gr">
+    <title lang="el">Βαμπιρίνα: Βαμπίρ στην Εφηβεία</title>
+    <desc lang="el">Το Χάλογουιν φτάνει και η Βι έχει να πάρει αποφάσεις.</desc>
+    <date>2025</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/238/972/040048035712000800_1794989109403.jpg" />
+    <episode-num system="onscreen">S2 E21</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127204500 +0000" stop="20261127210500 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Μία όμορφη καινούρια μαθήτρια τραβάει την προσοχή του Ρόμαν.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/247/756/040041603212000800_1794989309874.jpg" />
+    <episode-num system="onscreen">S2 E25</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127210500 +0000" stop="20261127213000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Την Παραμονή της Πρωτοχρονιάς οι Γκριν και η Γκλόρια προσπαθούν να πάρουν τις αποφάσεις τους για το νέο έτος. Ο Κρίκετ κι ο Ρέμι προκαλούν τον Βάσκεζ σε χιονοπόλεμο, ενώ η Τίλι φτιάχνει χιονάνθρωπο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/267/776/040026382912000800_1794989680297.jpg" />
+    <episode-num system="onscreen">S2 E53</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127213000 +0000" stop="20261127215500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Ο Χάρι κάνει κοπάνα. Η Κιφ και ο Μπάρι πιάνουν δουλειά.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/228/712/040038650412000800_1794988949590.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127215500 +0000" stop="20261127222000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα αγόρια βοηθούν τον Μπάλζιτ στην εργασία τη φυσικής, μια πύλη για τον Άρη. Η Κάντας δοκιμάζει την πύλη και βρίσκεται βασίλισσα στον κόκκινο πλανήτη.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/243/852/040005427012000800_1794989254170.jpg" />
+    <episode-num system="onscreen">S1 E23</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127222000 +0000" stop="20261127224000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα αγόρια φτιάχνουν διαστημόπλοιο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/168/76/040005427012000800_1795071513914.jpg" />
+    <episode-num system="onscreen">S1 E24</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127224000 +0000" stop="20261127230500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Μπιούφορντ λέει ότι τα αγόρια είναι καλύτερα στα σπορ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/168/76/040005427012000800_1795071513914.jpg" />
+    <episode-num system="onscreen">S1 E25</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261127230500 +0000" stop="20261127232500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Είναι Χριστούγεννα για την Οικογένεια Γκριν!</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/138/796/040026382912000800_1795071067040.jpg" />
+    <episode-num system="onscreen">S2 E33</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127232500 +0000" stop="20261127235000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Οι Γκριν κλείνονται στο ασανσέρ. Ο Ρέμι δέχεται πλύση εγκεφάλου.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/138/796/040026382912000800_1795071067040.jpg" />
+    <episode-num system="onscreen">S2 E34</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261127235000 +0000" stop="20261128001000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Τσιπ Γουίστλερ επιστρέφει για να εκδικηθεί τους Γκριν, αλλά αναγκάζεται να απολογηθεί. Η Ανδρομέδα και η Τίλι ακολουθούν την Γκλόρια σε μια λέσχη, όπου πρέπει να θεραπεύσουν την αμνησία της.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/138/796/040026382912000800_1795071067040.jpg" />
+    <episode-num system="onscreen">S2 E35</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128001000 +0000" stop="20261128003500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Γκρέτελ σώζει το ίντερνετ. Η Λόρεν βοηθά την Γκρέτελ.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/144/652/040038290212000800_1795071116082.jpg" />
+    <episode-num system="onscreen">S2 E39</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128003500 +0000" stop="20261128005500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Ο Κέβιν αποκτά υπερδυνάμεις. Η Γκρέτελ αγωνίζεται στο διάστημα.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/144/652/040038290212000800_1795071116082.jpg" />
+    <episode-num system="onscreen">S2 E40</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128005500 +0000" stop="20261128012000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα αγόρια φτιάχνουν ταινία κινουμένων σχεδίων.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/168/76/040005427012000800_1795071513914.jpg" />
+    <episode-num system="onscreen">S1 E26</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128012000 +0000" stop="20261128014000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα παιδιά βρίσκουν ένα τέρας.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/166/624/040005427112000800_1795071503350.jpg" />
+    <episode-num system="onscreen">S2 E27</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128014000 +0000" stop="20261128020500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φέρμπ αναρωτιούνται τι να λέει ο Πέρι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/166/624/040005427112000800_1795071503350.jpg" />
+    <episode-num system="onscreen">S2 E28</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128020500 +0000" stop="20261128022500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Γκρέτελ χρησιμοποιεί το μυαλό της. Ο Κύριος Υπολογιστής.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/144/652/040038290212000800_1795071116082.jpg" />
+    <episode-num system="onscreen">S2 E46</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128022500 +0000" stop="20261128024500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Γκρέτελ ψαρεύει. Ο Χάμστερ ανταλλάζει σώμα.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/144/652/040038290212000800_1795071116082.jpg" />
+    <episode-num system="onscreen">S2 E47</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128024500 +0000" stop="20261128030500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Έρχεται η γιαγιά Τρούντι. Η Χιρόμι δημιουργεί τέχνη.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/144/652/040038290212000800_1795071116082.jpg" />
+    <episode-num system="onscreen">S2 E48</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128030500 +0000" stop="20261128033000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ αφήνει την Γκλόρια να δουλέψει μόνη της στο καφέ, ενώ απολαμβάνει την παρέλαση στο δεκαπεντάλεπτο διάλειμμα του. Ο Κρίκετ πείθει τον Μπιλ να μετατρέψει το φορτηγάκι του σε καντίνα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/142/200/040025906512000800_1795071095455.jpg" />
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128033000 +0000" stop="20261128035000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Για να εντυπωσιάσει την καινούρια της φίλη, η Τίλι ισχυρίζεται πως είδε πέτρινα αγάλματα να ζωντανεύουν. Όταν οι Γκριν τρώνε σε μία ψαροταβέρνα, ο Κρίκετ και η Τίλι αποφασίζουν να σώσουν ένα χταπόδι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/142/200/040025906512000800_1795071095455.jpg" />
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128035000 +0000" stop="20261128040000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ Γκριν και η οικογένειά του μετακομίζουν από την επαρχία στη Μεγαλούπολη. Κι ενώ προσπαθούν να εγκλιματιστούν, οι απόψεις τους για τις διαφορές ανάμεσα στην πόλη και στην ύπαιθρο αποκαλύπτονται με άκρως διασκεδαστικό τρόπο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/164/172/040034394512000800_1795071468349.jpg" />
+    <episode-num system="onscreen">E62</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128040000 +0000" stop="20261128042000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Η Κιφ έχει αϋπνία. Η Πάτι συμπεριφέρεται περίεργα.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/150/8/040038650412000800_1795071186388.jpg" />
+    <episode-num system="onscreen">S2 E49</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128042000 +0000" stop="20261128044500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Η Κιφ και ο Ρέτζι συγκρούονται. Ο Τρέβορ και το πιάνο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/150/8/040038650412000800_1795071186388.jpg" />
+    <episode-num system="onscreen">S2 E50</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128044500 +0000" stop="20261128051000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η γιαγιά τα βάζει με τους πειρατές.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/164/172/040034394512000800_1795071468349.jpg" />
+    <episode-num system="onscreen">S4 E105</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128051000 +0000" stop="20261128053000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Μπιλ παίρνει μια συσκευή γονεϊκού συστήματος.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/164/172/040034394512000800_1795071468349.jpg" />
+    <episode-num system="onscreen">E26</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128053000 +0000" stop="20261128055500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Μέγκατεκ αποκαλύπτει τηλεοπτικές σειρές. Το καρτ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/164/172/040034394512000800_1795071468349.jpg" />
+    <episode-num system="onscreen">S4 E107</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128055500 +0000" stop="20261128062000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ οδηγούν ένα κοπάδι βοοειδή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/168/76/040005427012000800_1795071513914.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128062000 +0000" stop="20261128064500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ αναζητούν τη δική τους μούμια.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/168/76/040005427012000800_1795071513914.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128064500 +0000" stop="20261128071000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ακουματισμό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E158</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128071000 +0000" stop="20261128073500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128073500 +0000" stop="20261128075500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128075500 +0000" stop="20261128082000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ρέμι και Κρίκετ μετακομίζουν σε δικό διαμέρισμα, αλλά ανακαλύπτουν ότι η συνεχόμενη διασκέδαση καταλήγει σε χάος. Η Τίλι εργάζεται ως εθελόντρια στο καταφύγιο ζώων, αλλά δεν θέλει να αποχωριστεί κανένα από αυτά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/142/200/040025906512000800_1795071095455.jpg" />
+    <episode-num system="onscreen">S1 E30</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128082000 +0000" stop="20261128084500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ παίρνει έναν ρόλο σε διαφημιστικό αλλά χάνει την αυτοπεποίθησή του. Ο Μπιλ αντικαθιστά το φορτηγό του με ένα καινοτόμο ηλεκτρικό αυτοκίνητο, αλλά κερδίζει ακόμα περισσότερα απ' ό,τι περίμενε.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/138/796/040026382912000800_1795071067040.jpg" />
+    <episode-num system="onscreen">S2 E31</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128084500 +0000" stop="20261128090500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα παιδιά βοηθούν τον Μπάλζιτ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/166/624/040005427112000800_1795071503350.jpg" />
+    <episode-num system="onscreen">S2 E44</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128090500 +0000" stop="20261128093000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Μπρουκς και Τζέσι αναγκάζονται να επισπεύσουν τον γάμο τους.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/166/624/040005427112000800_1795071503350.jpg" />
+    <episode-num system="onscreen">S2 E45</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128093000 +0000" stop="20261128095500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Μια ματιά στο μέλλον: τα παιδιά είναι πλέον έφηβοι. Ο Φινέας είναι ερωτευμένος με την Ίσα. Η Κάντας πλέον δεν ενδιαφέρεται να τσακώσει τα αγόρια και ο Ντουφ πουλάει τις συσκευές του.</desc>
+    <credits>
+      <director>Ρόμπερτ Χιουζ</director>
+      <actor>Άλισον Στόουνερ</actor>
+      <actor>Άσλεϊ Τίσντεϊλ</actor>
+      <actor>Κέλι Χου</actor>
+      <actor>Μίτσελ Μούσο</actor>
+    </credits>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/167/600/040006666212000800_1795071493704.jpg" />
+    <episode-num system="onscreen">S4 E126</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128095500 +0000" stop="20261128102000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Ο Trevor γίνεται η νέας μανίας στο σχολείο του Table Town, αλλά με τι κόστος; Η Kiff, ο Barry και η Terri πηγαίνουν στο εμπορικό κέντρο του Table Town, αλλά παγιδεύονται σε μια ατέλειωτη ουρά.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/150/8/040038650412000800_1795071186388.jpg" />
+    <episode-num system="onscreen">S2 E47</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128102000 +0000" stop="20261128104500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Επινοείται ένα νέο άθλημα. Ένας αποχυμωτής σπάει.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/150/8/040038650412000800_1795071186388.jpg" />
+    <episode-num system="onscreen">S2 E48</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128104500 +0000" stop="20261128110500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ κάνει μια μάχη με χειραψίες.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/164/172/040034394512000800_1795071468349.jpg" />
+    <episode-num system="onscreen">S4 E84</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128110500 +0000" stop="20261128113000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Οι Γκριν πηγαίνουν σε έναν αγώνα χόκεϊ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/164/172/040034394512000800_1795071468349.jpg" />
+    <episode-num system="onscreen">S4 E85</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128113000 +0000" stop="20261128115500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ κάνει μια φάρσα. Ο Μπιλ παραπλανά την Τίλι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/164/172/040034394512000800_1795071468349.jpg" />
+    <episode-num system="onscreen">S4 E95</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128115500 +0000" stop="20261128122000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας γίνεται επίτιμη δήμαρχος για μία μέρα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/166/624/040005427112000800_1795071503350.jpg" />
+    <episode-num system="onscreen">S2 E57</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128122000 +0000" stop="20261128124500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ φτιάχνουν ένα λαβύρινθο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/166/624/040005427112000800_1795071503350.jpg" />
+    <episode-num system="onscreen">S2 E58</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128124500 +0000" stop="20261128131000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Οι Λέιντιμπαγκ κι Κατ Νουάρ αντιμετωπίζουν τον Ματάγκι-Γκόζεν.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S5 E123</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128131000 +0000" stop="20261128133500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128133500 +0000" stop="20261128135500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128135500 +0000" stop="20261128142000 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Μία όμορφη καινούρια μαθήτρια τραβάει την προσοχή του Ρόμαν.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/192/500/040041603212000800_1795071901035.jpg" />
+    <episode-num system="onscreen">S2 E25</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128142000 +0000" stop="20261128144500 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Οι ήρωές μας θέλουν να σταματήσουν τη Μόρνταμ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/191/1024/040055009212000800_1795071903531.jpg" />
+    <episode-num system="onscreen">S1 E11</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128144500 +0000" stop="20261128151000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128151000 +0000" stop="20261128153500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128153500 +0000" stop="20261128155500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Το πάρτι της γειτονιάς. Η μαμά γίνεται σύννεφο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/162/720/040028965812000800_1795071424129.jpg" />
+    <episode-num system="onscreen">S5 E137</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128155500 +0000" stop="20261128162000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Η Κιφ έχει αϋπνία. Η Πάτι συμπεριφέρεται περίεργα.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/150/8/040038650412000800_1795071186388.jpg" />
+    <episode-num system="onscreen">S2 E49</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128162000 +0000" stop="20261128164500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Οι Τσάτερλι ετοιμάζονται. Οι μαθητές διαδίδουν τα νέα.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/150/8/040038650412000800_1795071186388.jpg" />
+    <episode-num system="onscreen">E13</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128164500 +0000" stop="20261128171000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Η παρέα εξερευνά ένα νησί στα ανοιχτά του Ουιμπέρ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/191/1024/040055009212000800_1795071903531.jpg" />
+    <episode-num system="onscreen">S1 E7</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128171000 +0000" stop="20261128173000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Στον χορό του Αγίου Βαλεντίνου, ο Κρίκετ αναπτύσσει αισθήματα για την Γκαμπριέλα! Ο Κρίκετ συνεργάζεται με τον Αστυνόμο Κις για να βρουν ποιος βρωμίζει τη γειτονιά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/142/200/040025906512000800_1795071095455.jpg" />
+    <episode-num system="onscreen">S1 E27</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128173000 +0000" stop="20261128175500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Γιαγιά σνομπάρει την Τίλι στο δημόσιο πάρκο, έτσι η Τίλι προσπαθεί να την κάνει να ζηλέψει. Η Γιαγιά φτιάχνει ιδιαίτερα μπισκότα όταν χτυπάνε τα παιδιά, δεν φτιάχνει περισσότερα όμως όταν γίνονται καλά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/142/200/040025906512000800_1795071095455.jpg" />
+    <episode-num system="onscreen">S1 E28</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128175500 +0000" stop="20261128182000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας δεν μπορεί να σηκωθεί από το κρεβάτι και τα αγόρια τής αναθέτουν κάποια πράγματα που πρέπει να κάνει.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/155/388/040005427412000800_1795071332935.jpg" />
+    <episode-num system="onscreen">S3 E75</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128182000 +0000" stop="20261128184500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα παιδιά φτιάχνουν μια εκδοχή του αγαπημένου τους παιχνιδιού.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/155/388/040005427412000800_1795071332935.jpg" />
+    <episode-num system="onscreen">S3 E76</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128184500 +0000" stop="20261128191000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Ο Σάντοου Μοθ βάζει σε λειτουργία την τελική του επίθεση...</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S4 E103</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128191000 +0000" stop="20261128193000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128193000 +0000" stop="20261128195500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/151/484/040035157712000800_1795071220588.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128195500 +0000" stop="20261128202000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Ο Μπόμπι θέλει να συμφιλιωθεί με την ιδέα του χαμού.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/191/1024/040055009212000800_1795071903531.jpg" />
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128202000 +0000" stop="20261128204500 +0000" channel="disneychannel.gr">
+    <title lang="el">Βαμπιρίνα: Βαμπίρ στην Εφηβεία</title>
+    <desc lang="el">Η Βι και η παρέα αντιμετωπίζουν την προφητεία.</desc>
+    <date>2025</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/181/764/040048035712000800_1795071787413.jpg" />
+    <episode-num system="onscreen">S2 E22</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128204500 +0000" stop="20261128210500 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Η Μπίλι βοηθάει τον Τζάστιν να βρεί το χαμένο του πνεύμα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/192/500/040041603212000800_1795071901035.jpg" />
+    <episode-num system="onscreen">S2 E26</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128210500 +0000" stop="20261128213000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Τα παιδιά παίζουν ένα παιχνίδι ρόλων στο σπίτι του Ρέμι, αλλά οι κανόνες του οδηγούν σε καβγά. Οι Γκριν βγαίνουν για βραδιά καραόκε, αλλά η Τίλι δυσκολεύεται να εκφραστεί μέσω του τραγουδιού.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/138/796/040026382912000800_1795071067040.jpg" />
+    <episode-num system="onscreen">S2 E54</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128213000 +0000" stop="20261128215500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Η κατάρα. Η Κιφ και ο Μπάρι πρέπει να μιλήσουν.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/150/8/040038650412000800_1795071186388.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128215500 +0000" stop="20261128222000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Διαγωνισμός κηπουρικής για τον Μπαλζίτ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/166/624/040005427112000800_1795071503350.jpg" />
+    <episode-num system="onscreen">S2 E29</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128222000 +0000" stop="20261128224000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Φινέας και Φερμπ γεμίζουν την πισίνα της Ιζαμπέλα με ζελέ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E30</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128224000 +0000" stop="20261128230500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας θέλει να βρει τις εφευρέσεις των Φινέα και Φερμπ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E31</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261128230500 +0000" stop="20261128232500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ ποζάρει σαν σταρ. Ο Ρέμι πάει σε κατασκήνωση ράγκμπι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/57/664/040026382912000800_1795157262028.jpg" />
+    <episode-num system="onscreen">S2 E36</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128232500 +0000" stop="20261128235000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ και ο Ρέμι λιώνουν απ' τη ζέστη. Ο Κρίκετ ξεκινά μια φάρσα με εξωγήινους.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/57/664/040026382912000800_1795157262028.jpg" />
+    <episode-num system="onscreen">S2 E37</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261128235000 +0000" stop="20261129001000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Οι Γκριν πάνε στην παραλία! Ο Κρίκετ επεμβαίνει στα όνειρα των άλλων.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/57/664/040026382912000800_1795157262028.jpg" />
+    <episode-num system="onscreen">S2 E38</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129001000 +0000" stop="20261129003500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Χιρόμι ψάχνει τον Σούπερ Τύπο. Η θεία του Νορντλ εμφανίζεται.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/58/140/040038290212000800_1795157270602.jpg" />
+    <episode-num system="onscreen">S2 E41</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129003500 +0000" stop="20261129005500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Ένα ταξίδι με τρένο γίνεται τρομακτικό. Η Φρεντ γίνεται πρόεδρος του σχολείου.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/58/140/040038290212000800_1795157270602.jpg" />
+    <episode-num system="onscreen">S2 E42</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129005500 +0000" stop="20261129012000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ πιστεύουν ότι ο Πέρι γέννησε αυγό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E32</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129012000 +0000" stop="20261129014000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ χτυπούν κατά λάθος ένα εξωγήινο σκάφος.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E33</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129014000 +0000" stop="20261129020500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο γείτονας έχει επισκέπτες.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E34</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129020500 +0000" stop="20261129022500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Χιρόμι ξεγελά την Γκρέτελ. Ο Κέβιν σώζει τη Χιρόμι.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/58/140/040038290212000800_1795157270602.jpg" />
+    <episode-num system="onscreen">S2 E49</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129022500 +0000" stop="20261129024500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Ο Μόρντρος έρχεται. Η Γκρέτελ αντεπιτίθεται.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/58/140/040038290212000800_1795157270602.jpg" />
+    <episode-num system="onscreen">S2 E50</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129024500 +0000" stop="20261129030500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Οι Χάμστερ και Γκρέτελ αποκτούν υπερδυνάμεις.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/58/140/040038290212000800_1795157270602.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129030500 +0000" stop="20261129033000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Με το πρώτο του φιλοδώρημα από τη δουλειά στο Big Coffee, ο Κρίκετ αγοράζει ένα ψάρι παιχνίδι που τραγουδάει. Η Τίλι βρίσκει μια φωλιά πουλιών και φροντίζει τα αυγά, ελπίζοντας πως θ' αφήσει το αποτύπωμά της στους νεοσσούς.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/188/040025906512000800_1795157282297.jpg" />
+    <episode-num system="onscreen">S1 E12</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129033000 +0000" stop="20261129035000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Γιαγιά λέει στον Κρίκετ και στην Τίλι πως υπάρχει θαμμένος θησαυρός στο οικόπεδό τους. Ο Κρίκετ προσθέτει τα δικά του σκίτσα στους αφηρημένους πίνακες της Γκλόρια, που είναι στο καφέ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/188/040025906512000800_1795157282297.jpg" />
+    <episode-num system="onscreen">S1 E13</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129035000 +0000" stop="20261129040000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ Γκριν και η οικογένειά του μετακομίζουν από την επαρχία στη Μεγαλούπολη. Κι ενώ προσπαθούν να εγκλιματιστούν, οι απόψεις τους για τις διαφορές ανάμεσα στην πόλη και στην ύπαιθρο αποκαλύπτονται με άκρως διασκεδαστικό τρόπο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/16/040034394512000800_1795157593545.jpg" />
+    <episode-num system="onscreen">E63</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129040000 +0000" stop="20261129042000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Κάποιος απολύεται. Η Κιφ και ο Μπάρι παίζουν Πριτέντο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/32/264/040038650412000800_1795156838497.jpg" />
+    <episode-num system="onscreen">S2 E52</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129042000 +0000" stop="20261129044500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Το φετινό σχολικό μιούζικαλ. Ο Τσαμπλς χάνει τη δουλειά του.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/32/264/040038650412000800_1795156838497.jpg" />
+    <episode-num system="onscreen">S2 E53</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129044500 +0000" stop="20261129051000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ ανυπομονεί. Ο Κρίκετ παραβιάζει περίεργους νόμους.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/16/040034394512000800_1795157593545.jpg" />
+    <episode-num system="onscreen">S4 E108</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129051000 +0000" stop="20261129053000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Γκλόρια προσλαμβάνει φίλες της.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/16/040034394512000800_1795157593545.jpg" />
+    <episode-num system="onscreen">E8</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129053000 +0000" stop="20261129055500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Κρίκετ και Ρέμι στο μουσείο. Ο Κρίκετ ήταν απρογραμμάτιστος.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/16/040034394512000800_1795157593545.jpg" />
+    <episode-num system="onscreen">S4 E110</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129055500 +0000" stop="20261129062000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας δέχεται την πρόκληση του Μπιούφορντ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/516/040005427012000800_1795157591054.jpg" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129062000 +0000" stop="20261129064500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ οργανώνουν μια ημέρα με δραστηριότητες.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/516/040005427012000800_1795157591054.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129064500 +0000" stop="20261129071000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ακουματισμό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E158</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129071000 +0000" stop="20261129073500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Χρυσαλίς συνεχίζει την προσπάθειά της, να αποκαλύψει την ταυτότητα της Λέιντιμπαγκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E159</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129073500 +0000" stop="20261129075500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129075500 +0000" stop="20261129082000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η γιαγιά πείθει τους γείτονες ότι είναι μάγισσα και ο Μπιλ διοργανώνει ένα μπάρμπεκιου. O Κρίκετ έρχεται αντιμέτωπος με ένα δίλημμα, όταν το σχέδιό του να εκμεταλλευτεί οικονομικά ένα πηγάδι ευχών αιφνιδιάζει την Τίλυ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/57/664/040026382912000800_1795157262028.jpg" />
+    <episode-num system="onscreen">S2 E32</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129082000 +0000" stop="20261129084500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Είναι Χριστούγεννα για την Οικογένεια Γκριν!</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/57/664/040026382912000800_1795157262028.jpg" />
+    <episode-num system="onscreen">S2 E33</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129084500 +0000" stop="20261129090500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ διασκεδάζουν με μια συσκευή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E46</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129090500 +0000" stop="20261129093000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας συμμετέχει σε έναν διαγωνισμό πατέρα-κόρης.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E47</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129093000 +0000" stop="20261129095500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας με τον Φερμπ και την παρέα διοργανώνουν μια καλοκαιρινή συναυλία, αλλά η καινούργια συσκευή του Ντουφενσμίρτζ κουνάει τη Γη και θέτει σε κίνδυνο το καλοκαίρι.</desc>
+    <credits>
+      <director>Ρόμπερτ Χιουζ</director>
+      <actor>Άλισον Στόουνερ</actor>
+      <actor>Άσλεϊ Τίσντεϊλ</actor>
+      <actor>Κέλι Χου</actor>
+      <actor>Μίτσελ Μούσο</actor>
+    </credits>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/31/288/040006666212000800_1795156805445.jpg" />
+    <episode-num system="onscreen">S4 E127</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129095500 +0000" stop="20261129102000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Η Κιφ έχει αϋπνία. Η Πάτι συμπεριφέρεται περίεργα.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/32/264/040038650412000800_1795156838497.jpg" />
+    <episode-num system="onscreen">S2 E49</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129102000 +0000" stop="20261129104500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Η Κιφ και ο Ρέτζι συγκρούονται. Ο Τρέβορ και το πιάνο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/32/264/040038650412000800_1795156838497.jpg" />
+    <episode-num system="onscreen">S2 E50</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129104500 +0000" stop="20261129110500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Τίλι εξερευνά το Διαδίκτυο. Ο Κρίκετ βοηθά τον Γκρέγκλι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/16/040034394512000800_1795157593545.jpg" />
+    <episode-num system="onscreen">S4 E86</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129110500 +0000" stop="20261129113000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Τίλι κατοικεί σε δέντρο. Ο Βάσκεζ μιλάει με θεραπευτή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/16/040034394512000800_1795157593545.jpg" />
+    <episode-num system="onscreen">S4 E87</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129113000 +0000" stop="20261129115500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Τσιπ επιστρατεύει βοήθεια. Οι Γκριν κρύβονται.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/84/16/040034394512000800_1795157593545.jpg" />
+    <episode-num system="onscreen">S4 E96</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129115500 +0000" stop="20261129122000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Στο Συνέδριο Κόμικ τα αγόρια έχουν μία διαμάχη.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E59</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129122000 +0000" stop="20261129124500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας αποφασίζει να μην πιάσει τα αγόρια επ' αυτοφώρω.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E60</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129124500 +0000" stop="20261129131000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Λέιντιμπαγκ και ο Κατ Νουάρ αντιμετωπίζουν τον Χόαξερ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S5 E124</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129131000 +0000" stop="20261129133500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129133500 +0000" stop="20261129135500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129135500 +0000" stop="20261129142000 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Η Μπίλι βοηθάει τον Τζάστιν να βρεί το χαμένο του πνεύμα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/83/540/040041603212000800_1795157623300.jpg" />
+    <episode-num system="onscreen">S2 E26</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129142000 +0000" stop="20261129144500 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Ο Μπόμπι και η Ρόμι, είναι σίγουροι πως ζουν τέρατα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/64/496/040055009212000800_1795157374089.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129144500 +0000" stop="20261129151000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Χρυσαλίς συνεχίζει την προσπάθειά της, να αποκαλύψει την ταυτότητα της Λέιντιμπαγκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E159</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129151000 +0000" stop="20261129153500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129153500 +0000" stop="20261129155500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα παιδιά πάνε στον βυθό του ωκεανού.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/35/192/040028965812000800_1795156825513.jpg" />
+    <episode-num system="onscreen">S5 E138</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129155500 +0000" stop="20261129162000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Κάποιος απολύεται. Η Κιφ και ο Μπάρι παίζουν Πριτέντο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/32/264/040038650412000800_1795156838497.jpg" />
+    <episode-num system="onscreen">S2 E52</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129162000 +0000" stop="20261129164500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Οι μαθητές διαδίδουν τα νέα.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/32/264/040038650412000800_1795156838497.jpg" />
+    <episode-num system="onscreen">E14</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129164500 +0000" stop="20261129171000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Ο Μπόμπι θέλει να συμφιλιωθεί με την ιδέα του χαμού.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/64/496/040055009212000800_1795157374089.jpg" />
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129171000 +0000" stop="20261129173000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ δημιουργεί πανικό, όταν ελευθερώνει νυφίτσες στο καφέ. Τα πράγματα όμως βγαίνουν εκτός ελέγχου. Η Νάνσι καταστρέφει κατά λάθος τον Σάξον, όμως η Τίλι ξεσπάει στη Γιαγιά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/188/040025906512000800_1795157282297.jpg" />
+    <episode-num system="onscreen">S1 E29</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129173000 +0000" stop="20261129175500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ρέμι και Κρίκετ μετακομίζουν σε δικό διαμέρισμα, αλλά ανακαλύπτουν ότι η συνεχόμενη διασκέδαση καταλήγει σε χάος. Η Τίλι εργάζεται ως εθελόντρια στο καταφύγιο ζώων, αλλά δεν θέλει να αποχωριστεί κανένα από αυτά.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/188/040025906512000800_1795157282297.jpg" />
+    <episode-num system="onscreen">S1 E30</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129175500 +0000" stop="20261129182000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα ξαδέρφια του Φερμπ από την Αγγλία έρχονται να τον επισκεφθούν και τον προκαλούν να παίξει μαζί τους ποδόσφαιρο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/76/708/040005427412000800_1795157458836.jpg" />
+    <episode-num system="onscreen">S3 E77</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129182000 +0000" stop="20261129184500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Πέρι κερδίζει σε διαγωνισμό και γίνεται εκπρόσωπος Τύπου.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/76/708/040005427412000800_1795157458836.jpg" />
+    <episode-num system="onscreen">S3 E78</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129184500 +0000" stop="20261129191000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Λέιντιμπαγκ και ο Κατ Νουάρ πέφτουν στην παγίδα του Σάντοου Μοθ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S4 E104</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129191000 +0000" stop="20261129193000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Χρυσαλίς συνεχίζει την προσπάθειά της, να αποκαλύψει την ταυτότητα της Λέιντιμπαγκ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E159</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129193000 +0000" stop="20261129195500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/236/040035157712000800_1795157142616.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129195500 +0000" stop="20261129202000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Οι κολλητοί φίλοι, Μπόμπι και Ρόμι, ανοίγουν κατά λάθος μια πύλη για τον Κάτω Κόσμο, μετατρέποντας τη γαλήνια παραθαλάσσια πόλη τους σε επίκεντρο δραστηριότητας τεράτων.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/64/496/040055009212000800_1795157374089.jpg" />
+    <episode-num system="onscreen">S1 E9</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129202000 +0000" stop="20261129204500 +0000" channel="disneychannel.gr">
+    <title lang="el">Βαμπιρίνα: Βαμπίρ στην Εφηβεία</title>
+    <desc lang="el">Η Βι φτάνει στο οικοτροφείο Γουίλσον Χολ.</desc>
+    <date>2025</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/26/908/040048035712000800_1795156756216.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129204500 +0000" stop="20261129210500 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Η Μπίλι και ο Μάιλο ανταλλάσσουν ραβδιά για μια μέρα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/83/540/040041603212000800_1795157623300.jpg" />
+    <episode-num system="onscreen">S2 E27</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129210500 +0000" stop="20261129213000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Μπιλ συνοδεύει τον Κρίκετ και την Γκαμπριέλα στο πρώτο τους ραντεβού. Η διαφωνία μεταξύ Κρίκετ και Τίλι μοιάζει με ριάλιτι σόου στα μάτια της Γλόρια και της Γιαγιάς.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/57/664/040026382912000800_1795157262028.jpg" />
+    <episode-num system="onscreen">S2 E55</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129213000 +0000" stop="20261129215500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Ο Μπάρι πηγαίνει στο λύκειο. Η Κιφ χάνει τον έλεγχο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/32/264/040038650412000800_1795156838497.jpg" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129215500 +0000" stop="20261129222000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας ανησυχεί ότι ο Τζέρεμι θα την εγκαταλείψει.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/28/360/040005427112000800_1795156755341.jpg" />
+    <episode-num system="onscreen">S2 E35</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129222000 +0000" stop="20261129224000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Πέρι αναλαμβάνει έναν πιο επικίνδυνο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E36</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129224000 +0000" stop="20261129230500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Μονόγραμμος και ο Ντούφενσμιρτζ είναι παρουσιαστές σόου.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E37</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261129230500 +0000" stop="20261129232500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Μπιλ εθίζεται στα βιντεοπαιχνίδια. Ο Κρίκετ 'τρελαίνεται'!</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E39</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129232500 +0000" stop="20261129235000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η μεγαλύτερη περιπέτεια της γιαγιάς. Τα ζώα παίρνουν τον έλεγχο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E40</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261129235000 +0000" stop="20261130001000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Οι Γκριν τρώνε στο Κρίσπις. Η Τίλι δίνει ένα δώρο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E41</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130001000 +0000" stop="20261130003500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Γκρέτελ πολεμά ρομπότ. Κακοί επιτίθενται στο σχολείο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/60/1016/040038290212000800_1795255824453.jpg" />
+    <episode-num system="onscreen">S2 E43</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130003500 +0000" stop="20261130005500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Ο Κέβιν γίνεται γιατρός. Η Γκρέτελ πουλάει παντελόνια.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/60/1016/040038290212000800_1795255824453.jpg" />
+    <episode-num system="onscreen">S2 E44</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130005500 +0000" stop="20261130012000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φέρμπ μεταφέρονται είκοσι χρόνια στο μέλλον.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E38</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130012000 +0000" stop="20261130014000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ τους συρρικνώνουν όλους.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E39</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130014000 +0000" stop="20261130020500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Μπαλζίτ θα συμμετάσχει σε ροκ συναυλία.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E40</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130020500 +0000" stop="20261130022500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Τα αδέρφια καταστρέφουν το δείπνο. Γκρέτελ εναντίον ηλεκτρικού καουμπόι!</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/60/1016/040038290212000800_1795255824453.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130022500 +0000" stop="20261130024500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Γκρέτελ εναντίον δίδυμων κακοποιών. Το 'προαίσθημα' της Γκρέτελ.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/60/1016/040038290212000800_1795255824453.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130024500 +0000" stop="20261130030500 +0000" channel="disneychannel.gr">
+    <title lang="el">Χάμστερ &amp; Γκρέτελ</title>
+    <desc lang="el">Η Φρεντ σε μυστική αποστολή. Η Γκρέτελ συναντά έναν ιδιαίτερα ξεχωριστό κακοποιό.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/60/1016/040038290212000800_1795255824453.jpg" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130030500 +0000" stop="20261130033000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Στην εκδρομή στο πολυσινεμά της Μεγαλούπολης, ο Κρίκετ πιστεύει πως είναι πολύ ώριμος για παιδική ταινία, και μπαίνει κρυφά σε μια ταινία ενηλίκων. Ο Κρίκετ βάζει το σπίτι του σε μια ιστοσελίδα ενοικιάσεων.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040025906512000800_1795255025730.jpg" />
+    <episode-num system="onscreen">S1 E14</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130033000 +0000" stop="20261130035000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ είναι ενθουσιασμένος για το πρώτο του Χάλογουιν στη Μεγαλούπολη. Μαζί με την Τίλι περιμένουν να μαζέψουν περισσότερα γλυκά απ' όσα έχουν μαζέψει ποτέ στην εξοχή!</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040025906512000800_1795255025730.jpg" />
+    <episode-num system="onscreen">S1 E15</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130035000 +0000" stop="20261130040000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ Γκριν και η οικογένειά του μετακομίζουν από την επαρχία στη Μεγαλούπολη. Κι ενώ προσπαθούν να εγκλιματιστούν, οι απόψεις τους για τις διαφορές ανάμεσα στην πόλη και στην ύπαιθρο αποκαλύπτονται με άκρως διασκεδαστικό τρόπο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/804/040034394512000800_1795255605744.jpg" />
+    <episode-num system="onscreen">E64</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130040000 +0000" stop="20261130042000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Ο θείος Πατ επιστρέφει. Ο Μπάρι οργανώνει ένα πάρτι.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/612/040038650412000800_1795255745445.jpg" />
+    <episode-num system="onscreen">S2 E54</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130042000 +0000" stop="20261130044500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Τα παιδιά γράφουν ένα τραγούδι. H επίσκεψη.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/612/040038650412000800_1795255745445.jpg" />
+    <episode-num system="onscreen">S2 E55</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130044500 +0000" stop="20261130051000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ Γκριν και η οικογένειά του μετακομίζουν από την επαρχία στη Μεγαλούπολη. Κι ενώ προσπαθούν να εγκλιματιστούν, οι απόψεις τους για τις διαφορές ανάμεσα στην πόλη και στην ύπαιθρο αποκαλύπτονται με άκρως διασκεδαστικό τρόπο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040025906512000800_1795255025730.jpg" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130051000 +0000" stop="20261130053000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Οι Γκρινς πηγαίνουν σε έναν αγώνα χόκεϊ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/804/040034394512000800_1795255605744.jpg" />
+    <episode-num system="onscreen">E9</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130053000 +0000" stop="20261130055500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Όταν οι Γκριν επισκέπτονται μία εσωτερική πισίνα, ο Κρίκετ καλείται να πηδήξει από τον πιο ψηλό βατήρα. Η Τίλι ισχυρίζεται πως το πνεύμα ενός σκύλου είναι μέσα στην κατσίκα τους, και δηλώνει συμμετοχή σε διαγωνισμό σκύλων.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040025906512000800_1795255025730.jpg" />
+    <episode-num system="onscreen">S1 E3</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130055500 +0000" stop="20261130062000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ βρίσκουν μια χρονομηχανή!</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/47/328/040005427012000800_1795255563190.jpg" />
+    <episode-num system="onscreen">S1 E7</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130062000 +0000" stop="20261130064500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας και ο Φερμπ φτιάχνουν το δικό τους τσίρκο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/47/328/040005427012000800_1795255563190.jpg" />
+    <episode-num system="onscreen">S1 E8</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130064500 +0000" stop="20261130071000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Λέιντμπαγκ αντιμετωπίζει τον Κατ Νουάρ... που έγινε από Ακούμα, Κατ Μπλανκ.</desc>
+    <date>2016</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/60/1016/040026126212000800_1795255819230.jpg" />
+    <episode-num system="onscreen">S3 E74</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130071000 +0000" stop="20261130073500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/660/040035157712000800_1795255722114.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130073500 +0000" stop="20261130075500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ερωτικά πονεμένο κακό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/660/040035157712000800_1795255722114.jpg" />
+    <episode-num system="onscreen">S7 E160</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130075500 +0000" stop="20261130082000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Οι Γκριν κλείνονται στο ασανσέρ. Ο Ρέμι δέχεται πλύση εγκεφάλου.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E34</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130082000 +0000" stop="20261130084500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Τσιπ Γουίστλερ επιστρέφει για να εκδικηθεί τους Γκριν, αλλά αναγκάζεται να απολογηθεί. Η Ανδρομέδα και η Τίλι ακολουθούν την Γκλόρια σε μια λέσχη, όπου πρέπει να θεραπεύσουν την αμνησία της.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E35</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130084500 +0000" stop="20261130090500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Tα παιδιά μαθαίνουν ότι ο Αϊ Βασίλης δεν θα έρθει.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E48</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130090500 +0000" stop="20261130093000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Κάρλ υποψιάζεται ότι ο Φινέας και ο Φερμπ σκαρώνουν κάτι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E49</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130093000 +0000" stop="20261130095500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Φινέας με τον Φερμπ και την παρέα διοργανώνουν μια καλοκαιρινή συναυλία, αλλά η καινούργια συσκευή του Ντουφενσμίρτζ κουνάει τη Γη και θέτει σε κίνδυνο το καλοκαίρι.</desc>
+    <credits>
+      <director>Ρόμπερτ Χιουζ</director>
+      <actor>Άλισον Στόουνερ</actor>
+      <actor>Άσλεϊ Τίσντεϊλ</actor>
+      <actor>Κέλι Χου</actor>
+      <actor>Μίτσελ Μούσο</actor>
+    </credits>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/49/280/040006666212000800_1795255575558.jpg" />
+    <episode-num system="onscreen">S4 E128</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130095500 +0000" stop="20261130102000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Κάποιος απολύεται. Η Κιφ και ο Μπάρι παίζουν Πριτέντο.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/612/040038650412000800_1795255745445.jpg" />
+    <episode-num system="onscreen">S2 E52</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130102000 +0000" stop="20261130104500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Το φετινό σχολικό μιούζικαλ. Ο Τσαμπλς χάνει τη δουλειά του.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/612/040038650412000800_1795255745445.jpg" />
+    <episode-num system="onscreen">S2 E53</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130104500 +0000" stop="20261130110500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Μεγάλη Πόλη είναι άγρια! Ο Ρέμι θέλει την κάρτα του Κρίκετ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/804/040034394512000800_1795255605744.jpg" />
+    <episode-num system="onscreen">S4 E88</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130110500 +0000" stop="20261130113000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Ρέμι επενδύει χρήματα. Ο Μπιλ γίνεται φίλος με τα κοράκια.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/804/040034394512000800_1795255605744.jpg" />
+    <episode-num system="onscreen">S4 E89</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130113000 +0000" stop="20261130115500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Τίλι παλεύει με την αναποφασιστικότητα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/804/040034394512000800_1795255605744.jpg" />
+    <episode-num system="onscreen">S4 E81</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130115500 +0000" stop="20261130122000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Μια συσκευή χωρίζει την Κάντας σε δύο προσωπικότητες.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E61</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130122000 +0000" stop="20261130124500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Kάντας γνωρίζει μια πριγκίπισσα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E62</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130124500 +0000" stop="20261130131000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Λέιντιμπαγκ και ο Κατ Νουάρ αντιμετωπίζουν την Αλήθεια.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/660/040035157712000800_1795255722114.jpg" />
+    <episode-num system="onscreen">S4 E79</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130131000 +0000" stop="20261130133000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/660/040035157712000800_1795255722114.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130133000 +0000" stop="20261130135500 +0000" channel="disneychannel.gr">
+    <title lang="el">Βαμπιρίνα: Βαμπίρ στην Εφηβεία</title>
+    <desc lang="el">Η Βι και η Σόφι περνούν από οντισιόν.</desc>
+    <date>2025</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040048035712000800_1795255653789.jpg" />
+    <episode-num system="onscreen">S1 E7</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130135500 +0000" stop="20261130142000 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Η Μπίλι και ο Μάιλο ανταλλάσσουν ραβδιά για μια μέρα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/37/68/040041603212000800_1795255412638.jpg" />
+    <episode-num system="onscreen">S2 E27</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130142000 +0000" stop="20261130144500 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Το τέρας του βάλτου κυνηγά τον Μπόμπι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040055009212000800_1795255010477.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130144500 +0000" stop="20261130151000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/660/040035157712000800_1795255722114.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130151000 +0000" stop="20261130153500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα παιδιά κάνουν λουτζ με έλκηθρο.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/43/424/040028965812000800_1795255530243.jpg" />
+    <episode-num system="onscreen">S5 E139</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130153500 +0000" stop="20261130155500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Στην πόλη εμφανίζεται ένας μεταλλικός ήρωας.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E53</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130155500 +0000" stop="20261130162000 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Ο θείος Πατ επιστρέφει. Ο Μπάρι οργανώνει ένα πάρτι.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/612/040038650412000800_1795255745445.jpg" />
+    <episode-num system="onscreen">S2 E54</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130162000 +0000" stop="20261130164500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Τα παιδιά γράφουν ένα τραγούδι. H επίσκεψη.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/612/040038650412000800_1795255745445.jpg" />
+    <episode-num system="onscreen">S2 E55</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130164500 +0000" stop="20261130171000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Οι κολλητοί φίλοι, Μπόμπι και Ρόμι, ανοίγουν κατά λάθος μια πύλη για τον Κάτω Κόσμο, μετατρέποντας τη γαλήνια παραθαλάσσια πόλη τους σε επίκεντρο δραστηριότητας τεράτων.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040055009212000800_1795255010477.jpg" />
+    <episode-num system="onscreen">S1 E9</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130171000 +0000" stop="20261130173000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ παίρνει έναν ρόλο σε διαφημιστικό αλλά χάνει την αυτοπεποίθησή του. Ο Μπιλ αντικαθιστά το φορτηγό του με ένα καινοτόμο ηλεκτρικό αυτοκίνητο, αλλά κερδίζει ακόμα περισσότερα απ' ό,τι περίμενε.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E31</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130173000 +0000" stop="20261130175500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η γιαγιά πείθει τους γείτονες ότι είναι μάγισσα και ο Μπιλ διοργανώνει ένα μπάρμπεκιου. O Κρίκετ έρχεται αντιμέτωπος με ένα δίλημμα, όταν το σχέδιό του να εκμεταλλευτεί οικονομικά ένα πηγάδι ευχών αιφνιδιάζει την Τίλυ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E32</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130175500 +0000" stop="20261130182000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Τα παιδιά συναντάνε ένα αγόρι.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/27/308/040005427412000800_1795255098384.jpg" />
+    <episode-num system="onscreen">S3 E79</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130182000 +0000" stop="20261130184500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο πύργος απόδρασης των αγοριών αποκτά αυτοσυνείδηση.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/27/308/040005427412000800_1795255098384.jpg" />
+    <episode-num system="onscreen">S3 E80</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130184500 +0000" stop="20261130191000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Λέιντι Μπαγκ κι ο Κατ Νουάρ αντιμετωπίζουν τον Συλλέκτη ή αλλιώς Γκαμπριέλ Αγκρέστ.</desc>
+    <date>2016</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/46/852/040025922412000800_1795255540133.jpg" />
+    <episode-num system="onscreen">S2 E27</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130191000 +0000" stop="20261130193000 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ θυμάται μια σημαντική στιγμή στην ερωτική της ζωή.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/660/040035157712000800_1795255722114.jpg" />
+    <episode-num system="onscreen">S7 E161</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130193000 +0000" stop="20261130195500 +0000" channel="disneychannel.gr">
+    <title lang="el">Oι Φανταστικές Ιστορίες της Λέιντι Μπαγκ και του Κατ Νουάρ</title>
+    <desc lang="el">Η Μαρινέτ προσπαθεί να αποτρέψει έναν ακουματισμό.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/54/660/040035157712000800_1795255722114.jpg" />
+    <episode-num system="onscreen">S7 E158</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130195500 +0000" stop="20261130202000 +0000" channel="disneychannel.gr">
+    <title lang="el">The Doomies</title>
+    <desc lang="el">Φαντάσματα ιππότες κυνηγούν την Κιμ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040055009212000800_1795255010477.jpg" />
+    <episode-num system="onscreen">S1 E10</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130202000 +0000" stop="20261130204500 +0000" channel="disneychannel.gr">
+    <title lang="el">Βαμπιρίνα: Βαμπίρ στην Εφηβεία</title>
+    <desc lang="el">Η πρώτη μέρα της Βι στο Γουίλσον Χολ.</desc>
+    <date>2025</date>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040048035712000800_1795255653789.jpg" />
+    <episode-num system="onscreen">S1 E2</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130204500 +0000" stop="20261130210500 +0000" channel="disneychannel.gr">
+    <title lang="el">Wizards Beyond Waverly Place</title>
+    <desc lang="el">Η Μπίλι προσπαθεί να ξαναμπεί στη λίστα των άτακτων παιδιών.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/37/68/040041603212000800_1795255412638.jpg" />
+    <episode-num system="onscreen">S2 E28</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130210500 +0000" stop="20261130213000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Ο Κρίκετ χαίρεται με μια λέξη, μη αποδεκτή κοινωνικά στη μεγαλούπολη, και προκαλεί την τύχη του με το να την επαναλαμβάνει. Οι Γκριν δοκιμάζουν νέες μεθόδους για να βελτιώσουν τις πωλήσεις τους.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/18/24/040026382912000800_1795255015662.jpg" />
+    <episode-num system="onscreen">S2 E56</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130213000 +0000" stop="20261130215500 +0000" channel="disneychannel.gr">
+    <title lang="el">Kiff</title>
+    <desc lang="el">Η Κιφ φτιάχνει τα τέλεια δημητριακά. Η Κιφ σε σχολή πιλότων.</desc>
+    <category lang="el">Σειρά</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/56/612/040038650412000800_1795255745445.jpg" />
+    <episode-num system="onscreen">S1 E6</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130215500 +0000" stop="20261130222000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Πέρι τα βάζει με ένα κουνέλι που λέγεται Ντένις.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/48/304/040005427112000800_1795255596849.jpg" />
+    <episode-num system="onscreen">S2 E41</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130222000 +0000" stop="20261130224000 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Ο Μπαλζίτ βρίσκεται σε μια γιγάντια φούσκα.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/834/440/040005427112000800_1795341646286.jpg" />
+    <episode-num system="onscreen">S2 E42</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130224000 +0000" stop="20261130230500 +0000" channel="disneychannel.gr">
+    <title lang="el">Φινέας και Φερμπ</title>
+    <desc lang="el">Η Κάντας νομίζει ότι ο Τζέρεμι τη χωρίζει.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/834/440/040005427112000800_1795341646286.jpg" />
+    <episode-num system="onscreen">S2 E43</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>G</value>
+    </rating>
+  </programme>
+<programme start="20261130230500 +0000" stop="20261130232500 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Το σχέδιο ζωής του Ρέμι τίθεται σε αμφισβήτηση όταν βλέπει ότι δεν είναι έτοιμος για ένα ρεσιτάλ βιολιού. Η γιαγιά γίνεται πειρατής ταξιτζής και ανακαλύπτει ότι οι καλύτεροι πελάτες της είναι ληστές.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/826/132/040026382912000800_1795341474313.jpg" />
+    <episode-num system="onscreen">S2 E42</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130232500 +0000" stop="20261130235000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Η Τίλι αποκτά νέο look. Ένα ρομπότ στη δούλεψη του Μπιλ.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/826/132/040026382912000800_1795341474313.jpg" />
+    <episode-num system="onscreen">S2 E43</episode-num>
+    <video>
+      <quality>SD</quality>
+    </video>
+    <rating system="GRen">
+      <value>PG</value>
+    </rating>
+  </programme>
+<programme start="20261130235000 +0000" stop="20261201001000 +0000" channel="disneychannel.gr">
+    <title lang="el">Οι Γκριν στη Μεγαλούπολη</title>
+    <desc lang="el">Τσιπ και Μπιλ γίνονται φίλοι. Ο Κρίκετ πέφτει θύμα απάτης.</desc>
+    <category lang="el">Παιδική</category>
+    <icon src="https://tr.static.cdns.cosmotetvott.gr/ote-prod/826/132/040026382912000800_1795341474313.jpg" />
+    <episode-num system="onscreen">S2 E44</episode-num>
     <video>
       <quality>SD</quality>
     </video>
